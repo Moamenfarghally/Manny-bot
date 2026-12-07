@@ -1,4 +1,4 @@
-Manny's discord bot!
+Manny's discord bot
 
 --- Features
 - image generator
